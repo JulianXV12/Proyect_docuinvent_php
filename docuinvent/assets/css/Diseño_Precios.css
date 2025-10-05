@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  background: #f6f9fb;
+  color: #111;
+}
+ 
+.top-bar {
+  background: linear-gradient( #98DEFF 0%, #bfefff 100%);
+  padding: 18px 30px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+.header-content {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  max-width:1200px;
+  margin:0 auto;
+}
+
+.logo { width: 300px; }
+
+.nav-bar { 
+  display:flex;
+  justify-content:center;
+  gap:16px;
+  margin-top:12px;
+}
+
+.nav-bar a button {
+  background: #fff;
+  color: #004aad;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 20px;
+  cursor:pointer;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+}
+
+.contenedor-precios {
+  max-width:1200px;
+  margin: 36px auto;
+  padding: 0 20px;
+  text-align:center;
+}
+
+h2 {
+  color:#004aad;
+  margin-bottom:20px;
+  font-size:28px;
+}
+
+/* mensajes */
+.msg { padding:12px 16px; border-radius:8px; margin-bottom:20px; display:inline-block; }
+.msg.success { background:#e6ffef; color:#056a2f; border:1px solid #baf0c8; }
+.msg.error { background:#ffecec; color:#8a1c1c; border:1px solid #f2b1b1; }
+
+.info { margin:20px 0; color:#333; }
+
+/* tarjeta de planes */
+.planes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  align-items: stretch;
+  margin-top: 20px;
+}
+
+.plan {
+  background: #fff;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 8px 18px rgba(14,30,37,0.06);
+  display:flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 320px;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.plan:hover { transform: translateY(-8px); box-shadow: 0 12px 28px rgba(14,30,37,0.09); }
+
+.plan h3 { margin:0 0 10px 0; color:#003080; font-size:20px; }
+.precio { font-size:22px; color:#007bff; margin-bottom:12px; font-weight:600; }
+
+.plan ul { list-style:none; padding:0; margin:0 0 18px 0; text-align:left; }
+.plan ul li { margin:8px 0; color:#333; font-size:0.96rem; }
+
+.plan.destacado {
+  border: 2px solid #004aad;
+  background: linear-gradient(180deg,#f4fbff,#eef9ff);
+}
+
+/* botón abajo */
+.empe-button {
+  margin-top: auto;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: none;
+  background:#004aad;
+  color:white;
+  font-weight:600;
+  cursor:pointer;
+  transition: background .12s;
+}
+
+.empe-button:hover { background:#003080; }
+ 
